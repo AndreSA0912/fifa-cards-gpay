@@ -48,3 +48,65 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+# FIFA Cards with Google Pay
+
+Una aplicación móvil desarrollada con React Native y Expo que permite comprar cartas de jugadores de FIFA usando Google Pay.
+
+## Características
+
+- 🃏 Cartas de jugadores FIFA con diseño atractivo
+- 💳 Integración con Google Pay para pagos seguros
+- 📱 Compatible con iOS y Android
+- 🎨 Interfaz temática adaptable (light/dark mode)
+
+## Tecnologías
+
+- React Native
+- Expo
+- TypeScript
+- Google Pay API
+- React Native Google Pay
+
+## Instalación
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/AndreSA0912/fifa-cards-gpay.git
+
+# Navegar al directorio
+cd fifa-cards-gpay
+
+# Instalar dependencias
+npm install
+
+# Instalar Google Pay
+npm install react-native-google-pay
+
+# Iniciar la aplicación
+expo start
+```
+
+## Configuración de Google Pay
+
+1. Obtén tu Merchant ID desde [Google Pay Console](https://pay.google.com/business/console)
+2. Configura el `app.json` con tu Merchant ID
+3. Para producción, cambia el environment de "TEST" a "PRODUCTION"
+
+## Estructura del Proyecto
+
+```
+├── components/
+│   ├── fifa-card.tsx
+│   └── themed-view.tsx
+├── services/
+│   └── google-pay.ts
+├── app/
+│   └── index.tsx
+└── hooks/
+    └── use-theme-color.ts
+```
+
+## Autor
+
+**Andre SA** - [AndreSA0912](https://github.com/AndreSA0912)
